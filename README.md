@@ -3,7 +3,7 @@
 # 안녕하세요, 임베디드 개발자 김인규입니다 👋
 
 **움직이는 것 아래, 칩 안까지 내려가 보는 임베디드 개발자**<br/>
-펌웨어에서 리눅스 커널, FPGA 위의 CPU와 저장 회로까지 직접 만들어 봤습니다.
+펌웨어에서 리눅스 커널, FPGA에 RISC-V CPU를 올리고 저장 회로까지 만들어 봤습니다.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=githubpages&logoColor=white)](https://genius1998.github.io/embedded_portfolio/)
 [![Email](https://img.shields.io/badge/effort98@naver.com-005FED?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:effort98@naver.com)
@@ -15,7 +15,7 @@
 
 - 🔧 **MCU 펌웨어**: STM32로 4ms 주기 제어 루프를 돌리는 2륜 밸런싱 로봇을 혼자 만들었습니다.
 - 🤖 **로봇·엣지 AI**: Jetson Nano 로봇이 선을 따라 달리며 콘을 피하고 큐브를 분리수거하도록 Isaac Sim 디지털 트윈에서 개발했습니다.
-- 💾 **FPGA · SSD**: FPGA 칩 하나에 RISC-V CPU와 NAND 전용 회로를 직접 넣어, 실물 NAND 플래시에 사진을 저장하는 미니 SSD를 만들었습니다.
+- 💾 **FPGA · SSD**: FPGA 칩 하나에 오픈소스 RISC-V CPU(PicoRV32)와 NAND 전용 회로를 함께 넣어, 실물 NAND 플래시에 사진을 저장하는 미니 SSD를 만들었습니다.
 - 🐧 **임베디드 리눅스**: 공식 드라이버 없이 Raspberry Pi 5의 GPIO 레지스터를 직접 제어하는 커널 모듈을 만들었습니다.
 - 🎓 국립금오공과대학교 전자공학부 반도체시스템전공 졸업 (2026.02)
 - 📚 SSAFY 16기 임베디드 트랙 교육 중 (2026.07 – 2027.06 예정)
@@ -60,7 +60,7 @@ MPU6050 기울기를 상보필터로 구하고 4ms(250Hz)마다 PID로 모터를
 
 **[FPGA·RISC-V 기반 미니 SSD](https://github.com/genius1998/fpga-riscv-mini-ssd)** · 2026.12 · 개인
 
-FPGA 하나에 RISC-V CPU와 NAND 전용 회로(Verilog)를 넣고 실물 NAND 칩을 연결해 사진을 저장하는 SSD. 전용 회로가 2KB 전송을 CPU보다 8배 이상 빠르게(10ms → 1.2ms) 처리. 같은 FTL의 STM32 버전으로 저장 중 선을 뽑아도 이어서 저장되는지 시험.
+FPGA 하나에 오픈소스 RISC-V CPU와 NAND 전용 회로(Verilog)를 넣고 실물 NAND 칩을 연결해 사진을 저장하는 SSD. 전용 회로가 2KB 전송을 CPU보다 8배 이상 빠르게(10ms → 1.2ms) 처리. 같은 FTL의 STM32 버전으로 저장 중 선을 뽑아도 이어서 저장되는지 시험.
 
 `FPGA` `Verilog` `RISC-V` `C` `SPI NAND` `FTL`
 </td>
@@ -68,7 +68,7 @@ FPGA 하나에 RISC-V CPU와 NAND 전용 회로(Verilog)를 넣고 실물 NAND �
 
 **이 세 프로젝트를 고른 이유**
 
-모두 실물 하드웨어를 직접 배선하고 돌려 본 프로젝트입니다.
+모두 실물 보드를 직접 다뤄 본 프로젝트입니다. Jetson은 실물로 선 따라가기를 만든 뒤, 콘 회피와 분리수거를 Isaac Sim 디지털 트윈에서 개발했습니다.
 
 - 🔧 **펌웨어**: 1초에 250번 기울기를 재고 바퀴를 돌림
 - 🤖 **로봇·AI**: 카메라로 길을 보고 피해 감
