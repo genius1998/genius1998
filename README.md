@@ -2,7 +2,7 @@
 
 # 안녕하세요, 임베디드 개발자 김인규입니다 👋
 
-**움직이는 것 아래, 칩 안까지 내려가 보는 임베디드 개발자**<br/>
+**HW와 SW를 이해하는 임베디드 개발자**<br/>
 펌웨어에서 리눅스 커널, FPGA에 RISC-V CPU를 올리고 저장 회로까지 만들어 봤습니다.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=githubpages&logoColor=white)](https://genius1998.github.io/embedded_portfolio/)
